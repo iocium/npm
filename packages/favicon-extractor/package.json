@@ -42,9 +42,9 @@
   "author": "Iocium",
   "license": "MIT",
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20251128.0",
+    "@cloudflare/workers-types": "^4.20251209.0",
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.10.1",
+    "@types/node": "^24.10.2",
     "auto-changelog": "^2.5.0",
     "jest": "^30.2.0",
     "ts-jest": "^29.3.2",

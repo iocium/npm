@@ -43,7 +43,7 @@
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/js-yaml": "^4.0.0",
-    "@types/node": "^24.10.1",
+    "@types/node": "^24.10.2",
     "@types/validator": "^13.0.0",
     "@types/yargs": "^17.0.0",
     "jest": "^30.2.0",
