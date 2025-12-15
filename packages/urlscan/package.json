@@ -37,9 +37,9 @@
   "devDependencies": {
     "@rollup/plugin-typescript": "^12.1.2",
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.10.1",
+    "@types/node": "^25.0.2",
     "jest": "^30.2.0",
-    "rollup": "^4.40.2",
+    "rollup": "^4.53.4",
     "ts-jest": "^29.3.2",
     "tslib": "^2.8.1",
     "tsup": "^8.5.0",
