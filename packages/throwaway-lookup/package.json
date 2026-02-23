@@ -33,7 +33,7 @@
   "license": "MIT",
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.10.1",
+    "@types/node": "^25.3.0",
     "auto-changelog": "^2.5.0",
     "jest": "^30.2.0",
     "ts-jest": "^29.0.0",
